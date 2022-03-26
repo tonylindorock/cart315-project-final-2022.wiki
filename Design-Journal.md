@@ -12,15 +12,20 @@ However, I have rebuilt the game from the ground up while keeping the same asset
 - Simple, minimal environment
 - Stylized models and particle effect
 - Responsive physics
+- Picking up and throwing!
 - Baked lighting
 - Raycast
 - Advanced signal system
+- Dodge ball like combat (not yet implemented)
 
 ## Questions
-1. How long can you last on the platform? (The clock counter is on the top of the screen)
-2. What do you feel about the control?
-3. Did you encounter any issue that affected the experience during your gameplay?
-4. Do you have any suggection to make this game more engaging or challenging? Or is there any feature you would like to see?
+1. What do you think this game is about?
+2. What did you feel about the control and the gameplay?
+3. Right now, all the levels are tutorials. Are they boring or are they doing a good job introducing you to the game?
+4. What is your thought on a timer? Do you think players should have limited time or unlimited in a level?
+5. In Level 3, the tv screen is changed to a hologram. Do you prefer the hologram or the tv in other levels?
+6. Did you encounter any issue that affected the experience during your gameplay?
+7. Do you think throwing produce into enemies would be a great addition to the game? Or do you think focusing on puzzles would be a better choice? Or maybe you actually have something else in mind?
 
 ***
 <h3 align="center"> Credits </h3>
