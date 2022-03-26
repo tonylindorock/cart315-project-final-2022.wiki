@@ -1,1 +1,3 @@
-Welcome to the cart315-project-final-2022 wiki!
+# CART 315 Final Project Design Journal
+
+### [Prototype • Orange Box](https://github.com/tonylindorock/cart315-project-final-2022/wiki/Design-Journal)
