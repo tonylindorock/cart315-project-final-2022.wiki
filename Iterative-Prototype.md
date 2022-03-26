@@ -2,7 +2,7 @@
 **It's an experiment**
 
 ## Design Hypothesis
-Orange Box (WIP title) is a continuation of Dodge, a prototype for me to explore using Unity physics as a major part of the gameplay. 
+Orange Box (WIP title) is a continuation of [**Dodge**](https://github.com/tonylindorock/cart315-2022/wiki/Prototype-2), a prototype for me to explore using Unity physics as a major part of the gameplay. 
 
 _Previously, players will need to dodge different kinds of food rolling down from the ramp. Upon being hit, the player will be launched into the air. The platform is narrow, so there is a chance that players will fall into the abyss below..._
 
