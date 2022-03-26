@@ -23,7 +23,7 @@ However, I have rebuilt the game from the ground up while keeping the same asset
 2. What did you feel about the control and the gameplay?
 3. Right now, all the levels are tutorials. Are they boring or are they doing a good job introducing you to the game?
 4. What is your thought on a timer? Do you think players should have limited time or unlimited in a level?
-5. In Level 3, the tv screen is changed to a hologram. Do you prefer the hologram or the tv in other levels?
+5. In Level 3, the tv screen is changed to a hologram. Do you prefer the hologram or the tv displays in other levels?
 6. Did you encounter any issue that affected the experience during your gameplay?
 7. Do you think throwing produce into enemies would be a great addition to the game? Or do you think focusing on puzzles would be a better choice? Or maybe you actually have something else in mind?
 
