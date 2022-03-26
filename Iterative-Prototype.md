@@ -6,12 +6,13 @@ Orange Box (WIP title) is a continuation of Dodge, a prototype for me to explore
 
 _Previously, players will need to dodge different kinds of food rolling down from the ramp. Upon being hit, the player will be launched into the air. The platform is narrow, so there is a chance that players will fall into the abyss below..._
 
-However, I have rebuilt the game from the ground up while keeping the same assets. In this prototype, players will go through several levels by following instructions from a screen. Dodge is evolved into "dodge ball" since all the food can be picked up and thrown by players.
+However, I have rebuilt the game from the ground up while keeping the same assets. I also utilized scripts from other prototyes and continued to improve my FPS controller. In this prototype, players will go through several levels by following instructions from a screen and solving puzzles. Dodge is evolved into "dodge ball" since all the food can be picked up and thrown by players.
 
 ### Features
 - Simple, minimal environment
 - Stylized models and particle effect
 - Responsive physics
+- Better FPS controller
 - Picking up and throwing!
 - Baked lighting
 - Raycast
