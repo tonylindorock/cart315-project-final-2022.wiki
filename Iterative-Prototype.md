@@ -36,3 +36,6 @@ However, I have rebuilt the game from the ground up while keeping the same asset
 
     HDRI
     https://polyhaven.com/a/studio_small_08
+
+    TEXTURE
+    https://www.kenney.nl/assets/prototype-textures
