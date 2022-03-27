@@ -23,7 +23,7 @@ However, I have rebuilt the game from the ground up while keeping the same asset
 1. What do you think this game is about?
 2. What did you feel about the control and the gameplay?
 3. Right now, all the levels are tutorials. Did they do a good job introducing you to the game?
-4. If you were the level designer, do you have any amazing idea for a future level?
+4. If you were the level designer, do you have any amazing idea for a future level? Or do you have something in mind to improve a current one?
 5. What is your thought on a timer? Do you think players should have limited time or unlimited in a level?
 6. In Level 3, the tv screen is changed to a hologram. Do you prefer the hologram or the tv displays in other levels?
 7. Do you think throwing produce into enemies would be a great addition to the game? Or do you think focusing on puzzles would be a better choice?
