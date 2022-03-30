@@ -1,5 +1,5 @@
 # Orange Box
-**It's an experiment**
+**It's an experimental therapy**
 
 ## Design Hypothesis
 Orange Box (WIP title) is a continuation of [**Dodge**](https://github.com/tonylindorock/cart315-2022/wiki/Prototype-2), a prototype for me to explore using Unity physics as a major part of the gameplay. 
