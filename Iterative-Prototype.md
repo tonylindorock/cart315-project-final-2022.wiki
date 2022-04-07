@@ -31,6 +31,48 @@ There are still some features unimplemented, such as trachcan robot enemies, thr
 7. Do you think throwing produce into enemies would be a great addition to the game? Or do you think focusing on puzzles would be a better choice?
 8. Did you have any other issue with the prototype? Or do you have any other comments?
 
+## Playtest Notes
+### Speculation
+Most playtesters thought of the game Portal which the protagonist is trapped inside a testing facility. Some thought the game was about health or food or OCD.
+
+### Control & Gameplay
+Most people thought the control and the gameplay were smooth and solid. Some found the walking a little bit slippy. One felt the throwing was a bit too low. One playtester had some issue with jumping that sometimes the character did not jump high enough.
+
+### Level Impressions
+Everybody agreed that all levels did a great job of introducing controls and rules to the player.
+
+### Thoughts for a level
+Most people proposed something new for a future level. Two of them wanted to see the comeback of Dodge mechanic. One person suggested moving or rotating targets and platforms so that players have to aim. One playtester mentioned juggling and different functions for different food. Another tester proposed a more complex food matching level that players have to remember which produce is in which box. 
+
+### Timer
+All playtesters did not oppose the idea of a timer in a level, but it only depends on what type of gameplay I want to achieve in the end. The timer is a good idea to increase the difficult.
+
+### Screen or Hologram
+The majority thought the hologram was better. The rest liked the screen better. One person mentioned that TV reminded them of someone was watching from somewhere.
+
+### Combat or Puzzle
+All players thought focusing on puzzles was a better approach though some of them also felt adding enemies could be a good idea but had to be done right.
+
+### Other issues
+Most playtesters did not have any issue with the prototype. Some of them liked the aesthetic. One playtester suggested to speed up the update time for hints on the screen.
+
+## Reflection
+The game is partially inspired by Portal so it makes sense that most players thought of it. I wanted to capture the same loneliness that it has. However, I kept the warm colour palette from Dodge because I didn’t intend to re-create Portal but something more of my style. The other things that other playtesters suggested were also very intriguing, especially OCD. Perhaps, the story could be about a patient overcoming their strange medical problems.
+
+I’m glad to see all the playtesters had a good experience with the control and gameplay. Though I reused my previous FPS controller, I added more logic to implement acceleration/momentum, ceiling detection, jump buffer, ability to run, and other improvements. Finally, I completed the objective I attempted in my first prototype, making a fully fledged FPS controller. For the gameplay, even though I had remade the game, half of the gameplay still ties to the physics in Unity. I improved the aiming so that object gets thrown towards the center of the screen. As for the jump issue, I encountered it once or while, but I haven’t had any issue now. Hopefully, it was caused by something before I reworked the code.
+
+This is my first prototype with multiple levels, and I knew I needed to have a natural and well paced progression, starting from introducing individual game mechanic to combining them into more complex puzzles. Though all players expressed the levels were pretty good. I still made some changes so that players will have to think.
+
+Everyone suggested something that can be added to the game. The combat/dodge ball system has been implemented, but I didn’t get to include it in a level. Hopefully, my last prototype can demonstrate this mechanic. Non-static platform is definitely something worth adding. Different produce with different functions can really make the game more unique.
+
+Because all the throwable object has a destroy script that it will self destroy after some time, I thought about adding a timer in a level so that players only have limited time to finish the puzzle. Based on playtesters’ opinions, I guess timer could be present in some certain levels.
+
+When I was making level 3, I had an issue with the TV screen because I couldn’t figure out a spot to place it that players would see it while not get affected by it. As a result, I changed it to a hologram so that players can see it and walk through it. Testers gave mixed reviews, so I think I could keep both in the game. One person’s thought about someone watching the player gave me the idea to add security cameras in all the levels.
+
+From the beginning, I wanted to have both combat and puzzles in this prototype. Since I didn’t fully implemented the enemy before the playtest, I could only ask if people would want it. Luckily, I got a chance to show it to my live playtester, and I received some positive feedback.
+
+Luckily, nobody had any major bug with the game. With everything I’ve built from the three prototypes, I’m fairly satisfied with this one. I thought it was a good choice to keep the original art style from Dodge because many people liked the aesthetic. However, there’re still some room for improvement and some more levels to make a more complete prototype for the last playtest. 
+
 ***
 <h3 align="center"> Credits </h3>
 
