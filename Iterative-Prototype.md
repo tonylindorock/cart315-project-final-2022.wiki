@@ -73,6 +73,23 @@ From the beginning, I wanted to have both combat and puzzles in this prototype. 
 
 Luckily, nobody had any major bug with the game. With everything I’ve built from the three prototypes, I’m fairly satisfied with this one. I thought it was a good choice to keep the original art style from Dodge because many people liked the aesthetic. However, there’re still some room for improvement and some more levels to make a more complete prototype for the last playtest. 
 
+## The Road to the Final
+There’re several changes between the iterative and the final prototype. All of them were intended to make the game more refined and complex. These changes can be found in UI, gameplay, level design, and sound effects. 
+
+First, I’ve transformed the main menu into something that looks like what you can see from a security camera. The screen will shift slightly based on the mouse movement, reassembling a moving wall camera. In addition to that, I have added actually security cameras that will always follow the player around in all the levels so that it will confirm the idea that someone is watching. I also decided to play Make Your Own Kind of Music at the start, simply just to create an up-beat and eerie atmosphere. The music will also become muffled when players start the game, making it sound like it’s coming from another room.
+
+In the 2nd level,  I added a deck in the middle so that players have to jump to get to the apple. I guess that’s one way to let player get familiar with jumping. I also wanted to hint that jumping and then throwing can help reach further, but since I’ve increased the throwing distance, it became unnecessary.
+
+In the 4th level, I moved the carrot to the top of the security camera and hid the apple behind some boxes. Comparing to the original level design, this revised version has more puzzle elements in it. Players are not just walking to the produce, picking it up, and throwing it. They now will have to think for a few seconds to realize what should they do to get to that carrot and the apple.
+
+Levels 5, 6, and 8 are all newly added levels that showcase the enemy and the combat system in the game. In the beginning of 5th level, players should see the first enemy robot getting hit by the apple. It can hint that enemy will die upon being hit by an object. Another robot behind the glass with text on the hologram should help demonstrate and explain the enemy’s behaviour to players. If players are feeling curious, an opening on the glass in the end allows them to test if they can kill the robot by hitting it with an apple.
+
+The 6th level combines the hit-the-target objective from level 2, parkour in level 3, and enemy robots. Players will face the possibility of being pushed off the platform before getting to the pumpkin. If feeling unsatisfied or revengeful, players can kill the enemy with the pumpkin before heading to the next level.
+
+Level 7 is unlike any level in the game. Instead of going forward, players are prompted to go down. It is inspired by the design level in Questionable Ethics, a custom-made map in Left 4 Dead 2. This level is purely here for the purpose of slowing down pace before the final level in the prototype. Players can play it safe or not. I enabled the fog to prevent players from just jumping down and landing on the exit since they can’t easily see what’s down there.
+
+Lastly, for the 8th level, it is one level I’m not too positive about. At first, I wanted to have the most epic sequence which players would have to fight through a lot of enemies before reaching the end, but the original design I tested was not very engaging and necessary. I could’ve rewritten the level objective script so that I could have an objective that requires players to kill all the enemies. However, I was running out of time so I improvised. Instead of killing all the robots, players can just run to the exit and beat the level. Though there’re a lot of enemies, players have the option not to fight them. The line of produce prompts players to pick them up and fight the enemy, but they totally don’t have to. Although it was not what I originally had in mind, I do think this design has some level of ingeniousness by providing players invisible choices. 
+
 ***
 <h3 align="center"> Credits </h3>
 
