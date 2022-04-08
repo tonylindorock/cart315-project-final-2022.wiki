@@ -8,8 +8,6 @@ _Previously, players will need to dodge different kinds of food rolling down fro
 
 However, I have rebuilt the game from the ground up while keeping the same assets. I also utilized scripts from other prototyes and continued to improve my FPS controller. In this prototype, players will go through several levels by following instructions from a screen and solving puzzles. Dodge is evolved into "dodge ball" since all the food can be picked up and thrown by players.
 
-There are still some features unimplemented, such as trachcan robot enemies, throwing force control, and moving platforms.
-
 ### Features
 - Simple, minimal environment
 - Stylized models and particle effect
@@ -19,7 +17,7 @@ There are still some features unimplemented, such as trachcan robot enemies, thr
 - Baked lighting
 - Raycast
 - Advanced signal system
-- Dodge ball like combat (not yet implemented)
+- Dodge ball like combat
 
 ## Questions
 1. What do you think this game is about?
